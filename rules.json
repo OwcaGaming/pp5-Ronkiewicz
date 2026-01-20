@@ -1,0 +1,13 @@
+{
+  "rules": [
+    "Get as close to 21 as possible without going over",
+    "Face cards (J, Q, K) are worth 10 points",
+    "Aces are worth 1 or 11 points (whichever is better)",
+    "Dealer must hit on 16 or less and stand on 17 or more",
+    "Blackjack (21 with 2 cards) beats regular 21",
+    "If you go over 21, you bust and lose immediately",
+    "Click 'Hit' to get another card, or 'Stand' to end your turn",
+    "The dealer's first card is hidden until you stand",
+    "Game statistics are saved automatically"
+  ]
+}

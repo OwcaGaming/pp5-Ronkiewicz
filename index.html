@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blackjack Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Blackjack Game</h1>
+
+      <div class="player-management">
+        <div class="player-selector">
+          <label for="player-input">Player Name:</label>
+          <input type="text" id="player-input" placeholder="Enter your name" />
+          <button id="add-player-btn">Play as New</button>
+          <select id="player-select">
+            <option value="">Select a player...</option>
+          </select>
+        </div>
+        <div id="current-player-display" class="current-player">
+          <span id="current-player-name">No player selected</span>
+        </div>
+      </div>
+
+      <div class="stats" id="stats">
+        <div class="stat-item">
+          <div class="stat-label">Wins</div>
+          <div class="stat-value" id="stat-wins">0</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">Losses</div>
+          <div class="stat-value" id="stat-losses">0</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">Draws</div>
+          <div class="stat-value" id="stat-draws">0</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-label">Games</div>
+          <div class="stat-value" id="stat-streak">0</div>
+        </div>
+      </div>
+
+      <div class="status-display" id="status-display">
+        Click "Deal" to start a new game!
+      </div>
+
+      <div class="game-area">
+        <div class="player-section">
+          <div class="player-title">Dealer</div>
+          <div class="score-display">
+            Score: <span id="dealer-score">0</span>
+          </div>
+          <div class="cards-container" id="dealer-cards"></div>
+        </div>
+
+        <div class="player-section">
+          <div class="player-title">Player</div>
+          <div class="score-display">
+            Score: <span id="player-score">0</span>
+          </div>
+          <div class="cards-container" id="player-cards"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="deal-btn">Deal</button>
+        <button id="hit-btn" disabled>Hit</button>
+        <button id="stand-btn" disabled>Stand</button>
+        <button id="reset-btn">Reset Stats</button>
+      </div>
+
+      <div class="instructions">
+        <h2>Game Rules</h2>
+        <ul id="rules-list">
+          <li>Loading rules...</li>
+        </ul>
+      </div>
+
+      <div class="leaderboard">
+        <h2>Leaderboard</h2>
+        <table id="leaderboard-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Wins</th>
+              <th>Losses</th>
+              <th>Draws</th>
+              <th>Total</th>
+              <th>Win Rate</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboard-body">
+            <tr>
+              <td colspan="6">No players yet</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
